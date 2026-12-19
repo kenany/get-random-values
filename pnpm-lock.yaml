@@ -52,8 +52,8 @@ importers:
         specifier: 5.11.0
         version: 5.11.0
       type-coverage:
-        specifier: 2.31.1
-        version: 2.31.1(typescript@6.0.3)
+        specifier: 2.31.3
+        version: 2.31.3(typescript@6.0.3)
       typescript:
         specifier: 6.0.3
         version: 6.0.3
@@ -1736,13 +1736,13 @@ packages:
     resolution: {integrity: sha512-1h/Lnq9yajKY2PEbBadPXj3VxsDDu844OnaAo52UVmIzIvwwtBPIuNvkjuzBlTWpfJyUbG3ez0KSBibQkj4ojg==}
     engines: {node: '>=0.6.11 <=0.7.0 || >=0.7.3'}
 
-  type-coverage-core@2.31.2:
-    resolution: {integrity: sha512-g6Pw+96CkXiW1H3iffNLDvCQxQEGpOqLJPEETHRPW3Gf377C10S2gxkS0U39xYosGoxcUOTGS1M5UfRbaPEvhg==}
+  type-coverage-core@2.31.3:
+    resolution: {integrity: sha512-zVtJx5WOq6UYtUdwyWkks45aD9iH6EoNqH+gL+FV7Y1Z8ekFq4eHVKXvS9y10yJR4254nHlCHNvesGFdhFPbQQ==}
     peerDependencies:
       typescript: 2 || 3 || 4 || 5 || 6 || 7
 
-  type-coverage@2.31.1:
-    resolution: {integrity: sha512-UrTaIe8+xyyTxmdX3cFOL2MGGFHGentJE+J2YzP82Sx8Dma0iAKOS4MYS2R0MpCNCYtpDLV1PkBfMlNyWgTHnw==}
+  type-coverage@2.31.3:
+    resolution: {integrity: sha512-IGVv5XuPAEhiXfQStANlohoEectY9+elyKiHKPoPDtMvYt7QEkk0UOUMVNtbG1AiNImvdMZ2kJILx3AVsaIOyQ==}
     hasBin: true
 
   type-fest@1.4.0:
@@ -3757,7 +3757,7 @@ snapshots:
 
   tunnel@0.0.6: {}
 
-  type-coverage-core@2.31.2(typescript@6.0.3):
+  type-coverage-core@2.31.3(typescript@6.0.3):
     dependencies:
       minimatch: 10.2.6
       normalize-path: 3.0.0
@@ -3765,11 +3765,11 @@ snapshots:
       tsutils: 3.21.0(typescript@6.0.3)
       typescript: 6.0.3
 
-  type-coverage@2.31.1(typescript@6.0.3):
+  type-coverage@2.31.3(typescript@6.0.3):
     dependencies:
       chalk: 4.1.2
       minimist: 1.2.8
-      type-coverage-core: 2.31.2(typescript@6.0.3)
+      type-coverage-core: 2.31.3(typescript@6.0.3)
     transitivePeerDependencies:
       - typescript
 
