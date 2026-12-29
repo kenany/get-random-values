@@ -19,8 +19,8 @@ importers:
         specifier: 1.4.6
         version: 1.4.6(semantic-release@25.0.9(supports-color@7.2.0)(typescript@6.0.3))
       '@kenan/biome-config':
-        specifier: 1.8.0
-        version: 1.8.0(@biomejs/biome@2.6.12)
+        specifier: 1.9.0
+        version: 1.9.0(@biomejs/biome@2.6.12)
       '@tsconfig/node22':
         specifier: 22.0.8
         version: 22.0.8
@@ -162,10 +162,10 @@ packages:
   '@isaacs/nonrecursive-glob-match@1.1.13':
     resolution: {integrity: sha512-ap2HdFYRGVOtvlEWco4U6rroKG8eFIjVCZPggbCBzctGQ/b/U6AFpfYiQazEkpo7aHxf6e7rJjjuRttbcgCylQ==}
 
-  '@kenan/biome-config@1.8.0':
-    resolution: {integrity: sha512-OzqqEaHSWZgPZ+K637xQ1y6dJ3/Q/xql+IDe3zG0JfPgfXAwZHTOOPioRaQNIV3L4h9EDMbueHYHgXkzEtSlMw==}
+  '@kenan/biome-config@1.9.0':
+    resolution: {integrity: sha512-r/amuF22nhtyIVGHgQKrdKb8HS1zKPd1CA9zDNcr8EIqXImTB7/u8vnMNug32Dt5c2POUbATl/WCcENjqJudkg==}
     peerDependencies:
-      '@biomejs/biome': ^2.6.11
+      '@biomejs/biome': ^2.6.12
 
   '@ljharb/now@1.0.1':
     resolution: {integrity: sha512-yRQ3B8l2v4vTLQ2l+4kBu6EsXaX7czuLB7fvUz0vkHHziHje75R2t/0Mm/vIo31tlZVCEvCoXHkNKW+ugv3uSA==}
@@ -1991,7 +1991,7 @@ snapshots:
 
   '@isaacs/nonrecursive-glob-match@1.1.13': {}
 
-  '@kenan/biome-config@1.8.0(@biomejs/biome@2.6.12)':
+  '@kenan/biome-config@1.9.0(@biomejs/biome@2.6.12)':
     dependencies:
       '@biomejs/biome': 2.6.12
 
