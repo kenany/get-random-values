@@ -49,8 +49,8 @@ importers:
         specifier: 25.0.9
         version: 25.0.9(supports-color@7.2.0)(typescript@6.0.3)
       tape:
-        specifier: 5.11.0
-        version: 5.11.0
+        specifier: 5.12.0
+        version: 5.12.0
       type-coverage:
         specifier: 2.31.3
         version: 2.31.3(typescript@6.0.3)
@@ -1682,8 +1682,8 @@ packages:
     resolution: {integrity: sha512-yEFYrVhod+hdNyx7g5Bnkkb0G6si8HJurOoOEgC8B/O0uXLHlaey/65KRv6cuWBNhBgHKAROVpc7QyYqE5gFng==}
     engines: {node: '>=20'}
 
-  tape@5.11.0:
-    resolution: {integrity: sha512-bp6lvkFt2evk2fb5uZISsqZ7e2EP/1kOY1ioaUjIx7Z+So5HLVM4YlhtUxjmAFCUn+FsefAn7rBbCBrRSMRgyg==}
+  tape@5.12.0:
+    resolution: {integrity: sha512-0IJ0K7YIiY0fD0mtrKqNxptqfHMYR5Ha1u6ur0s1Fy1vvSahfqcYWOTIsQI9MJlEB2Vu2ZV4oIdSu+kJc8BLoA==}
     hasBin: true
 
   temp-dir@3.0.0:
@@ -3681,7 +3681,7 @@ snapshots:
 
   tagged-tag@1.0.0: {}
 
-  tape@5.11.0:
+  tape@5.12.0:
     dependencies:
       '@ljharb/now': 1.0.1
       '@ljharb/resumer': 0.1.3
